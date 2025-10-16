@@ -1,0 +1,9 @@
+# 忽略本地构建和安装目录
+build/
+install/
+log/
+
+# 忽略 Windows 全局缓存路径
+ALLUSERSPROFILE/
+ProgramData/
+$(ALLUSERSPROFILE)/
